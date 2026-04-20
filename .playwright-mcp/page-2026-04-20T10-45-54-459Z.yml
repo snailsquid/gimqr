@@ -1,0 +1,7 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - heading "GIM QR Generator" [level=1] [ref=e5]
+      - textbox "Enter your content here..." [ref=e6]
+      - button "Generate" [disabled]
+  - alert [ref=e7]

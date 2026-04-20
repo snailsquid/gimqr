@@ -1,0 +1,9 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e9]:
+      - heading "QR Code Generated!" [level=2] [ref=e10]
+      - img "Generated QR Code" [ref=e11]
+      - generic [ref=e12]:
+        - button "Download" [ref=e13] [cursor=pointer]
+        - button "Create Again" [ref=e14] [cursor=pointer]
+  - alert [ref=e7]
